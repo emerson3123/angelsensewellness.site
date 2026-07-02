@@ -1,1 +1,1325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+    <title>Hearthside Review &mdash; The GPS Tracker Quietly Bringing Wandering Seniors Back Home</title>
+    <meta name="description" content="My 84-year-old mom drove three blocks to the store and vanished for seven hours. Troopers found her seventy-one miles away. Here's the GPS tracker I wish I'd known about sooner — built for seniors with memory loss, with live location, a call-to-answer speaker, and instant alerts the moment she leaves a familiar place.">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "My 84-Year-Old Mom Drove to the Store and Vanished for Seven Hours — Then I Found the GPS Tracker Built for Seniors Who Wander",
+        "author": { "@type": "Person", "name": "Diane Marsh" },
+        "datePublished": "2026-06-19",
+        "image": "img/03.webp"
+    }
+    </script>
+
+    <style>
+        :root {
+            --paper: #f6f1ea;
+            --card: #ffffff;
+            --ink: #241c20;
+            --body: #3a2f34;
+            --soft: #5c4e54;
+            --muted: #8a7d82;
+            --wine: #5b2333;
+            --wine-dark: #431825;
+            --teal: #1c6b6b;
+            --teal-dark: #145252;
+            --gold: #a8842c;
+            --line: #e3d8cd;
+            --line-soft: #ece2d7;
+            --shade: #faf5ee;
+            --display: "Libre Baskerville", Georgia, "Times New Roman", serif;
+            --text: "Mulish", -apple-system, "Segoe UI", Arial, sans-serif;
+            --col: 730px;
+        }
+
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: var(--text);
+            background: var(--paper);
+            color: var(--ink);
+            line-height: 1.7;
+            font-size: 17px;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; }
+
+        /* ---- top ad label ---- */
+        .adbar {
+            background: var(--wine-dark);
+            text-align: center;
+            padding: 7px 15px;
+            font-size: 11px;
+            color: #d9c3ca;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        /* ---- brand header (left aligned, minimal) ---- */
+        .brandbar {
+            background: var(--paper);
+            border-bottom: 1px solid var(--line);
+        }
+        .brandbar-inner {
+            max-width: 1080px;
+            margin: 0 auto;
+            padding: 22px 24px 20px;
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .brand-name {
+            font-family: var(--display);
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--wine);
+            letter-spacing: 0.5px;
+        }
+        .brand-name em {
+            font-style: italic;
+            color: var(--gold);
+        }
+        .brand-kicker {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            color: var(--muted);
+        }
+
+        /* ---- trust strip ---- */
+        .trust-strip {
+            background: var(--wine);
+            color: #f3e7ea;
+            text-align: center;
+            padding: 10px 15px;
+            font-size: 13.5px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+        .trust-strip span { margin: 0 10px; white-space: nowrap; }
+        .trust-strip .icon svg { fill: var(--gold); }
+
+        .crumbs {
+            max-width: var(--col);
+            margin: 0 auto;
+            padding: 16px 24px 0;
+            font-size: 12.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--gold);
+        }
+        .crumbs span { color: var(--muted); margin: 0 4px; }
+
+        .wrap {
+            max-width: var(--col);
+            margin: 0 auto;
+            padding: 0 24px 50px;
+        }
+
+        /* ---- headline block ---- */
+        .kicker {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--teal);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 18px 0 14px;
+        }
+        .title {
+            font-family: var(--display);
+            font-size: 33px;
+            font-weight: 700;
+            line-height: 1.32;
+            color: var(--ink);
+            margin-bottom: 22px;
+        }
+
+        .byline {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 0;
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+        }
+        .byline-badge {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: var(--wine);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--display);
+            font-size: 17px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .byline-name { font-weight: 800; font-size: 15px; color: var(--ink); }
+        .byline-role { font-size: 13px; color: var(--muted); }
+
+        .meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 13px;
+            color: var(--muted);
+            margin: 14px 0 26px;
+            flex-wrap: wrap;
+        }
+        .meta-dot {
+            width: 3px; height: 3px; border-radius: 50%;
+            background: #c7b9ae; display: inline-block;
+        }
+        .meta .chip { display: flex; align-items: center; gap: 5px; }
+
+        /* ---- figures ---- */
+        .figure { margin: 26px auto 30px; max-width: 560px; }
+        .figure img { border-radius: 3px; width: 100%; }
+        .figure figcaption {
+            font-size: 12.5px;
+            color: var(--muted);
+            font-style: italic;
+            text-align: center;
+            margin-top: 9px;
+            line-height: 1.5;
+        }
+
+        /* ---- prose ---- */
+        .prose { font-size: 18.5px; line-height: 1.75; color: var(--body); }
+        .prose p { margin-bottom: 19px; }
+        .prose strong { color: var(--ink); font-weight: 800; }
+        .prose em { color: var(--wine); }
+
+        .sec {
+            font-family: var(--display);
+            font-size: 26px;
+            font-weight: 700;
+            line-height: 1.4;
+            color: var(--wine);
+            margin: 42px 0 20px;
+            padding-left: 16px;
+            border-left: 4px solid var(--gold);
+        }
+
+        .drop {
+            background: var(--shade);
+            border: 1px solid var(--line);
+            border-radius: 4px;
+            padding: 20px 22px;
+            margin: 26px 0;
+            font-family: var(--display);
+            font-size: 19px;
+            line-height: 1.6;
+            color: var(--wine);
+            font-style: italic;
+        }
+
+        .icon { display: inline-block; vertical-align: middle; width: 16px; height: 16px; }
+        .icon svg { width: 100%; height: 100%; display: block; }
+        .icon-lg { width: 20px; height: 20px; }
+        .icon-star svg { fill: var(--gold); }
+        .icon-check svg { fill: var(--teal); }
+
+        /* ---- numbered step cards (features) ---- */
+        .steps { margin: 24px 0 8px; }
+        .step {
+            display: flex;
+            gap: 16px;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--line-soft);
+        }
+        .step:last-child { border-bottom: none; }
+        .step-num {
+            flex-shrink: 0;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--wine);
+            color: #fff;
+            font-family: var(--display);
+            font-size: 17px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .step-body { flex: 1; min-width: 0; }
+        .step-head {
+            font-size: 17px;
+            font-weight: 800;
+            color: var(--ink);
+            margin-bottom: 5px;
+            line-height: 1.4;
+        }
+        .step-body p { font-size: 15.5px; line-height: 1.65; color: var(--soft); }
+        .step-body strong { color: var(--wine); }
+
+        /* ---- offer / CTA ---- */
+        .offer {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-top: 4px solid var(--teal);
+            border-radius: 5px;
+            padding: 30px 28px;
+            margin: 38px 0;
+            text-align: center;
+            box-shadow: 0 8px 24px rgba(91,35,51,0.06);
+        }
+        .offer-kicker {
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--teal);
+            margin-bottom: 16px;
+        }
+        .offer-img { max-width: 300px; margin: 0 auto 20px; border-radius: 4px; }
+        .btn {
+            display: inline-block;
+            background: var(--teal);
+            color: #fff;
+            padding: 17px 30px;
+            border-radius: 40px;
+            font-size: 17px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            cursor: pointer;
+            border: none;
+            width: 100%;
+            max-width: 520px;
+            transition: background 0.2s, transform 0.1s;
+        }
+        .btn:hover { background: var(--teal-dark); }
+        .btn:active { transform: translateY(1px); }
+
+        .note {
+            background: var(--shade);
+            border-left: 3px solid var(--gold);
+            padding: 13px 16px;
+            font-size: 13.5px;
+            color: var(--soft);
+            line-height: 1.6;
+            text-align: left;
+            max-width: 520px;
+            margin: 20px auto 0;
+            border-radius: 0 4px 4px 0;
+        }
+        .note strong { color: var(--wine); }
+        .stock {
+            margin-top: 14px;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: var(--teal-dark);
+        }
+        .offer-bullets { text-align: left; max-width: 520px; margin: 0 auto 22px; }
+        .offer-bullets p {
+            font-size: 15.5px;
+            color: var(--body);
+            margin-bottom: 11px;
+            display: flex;
+            gap: 9px;
+            align-items: flex-start;
+        }
+        .offer-bullets .icon { margin-top: 3px; flex-shrink: 0; }
+
+        /* ---- timeline (first month) ---- */
+        .timeline { margin: 24px 0; border-left: 2px solid var(--line); padding-left: 24px; }
+        .tl-item { position: relative; padding-bottom: 26px; }
+        .tl-item:last-child { padding-bottom: 0; }
+        .tl-item::before {
+            content: '';
+            position: absolute;
+            left: -31px;
+            top: 4px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--gold);
+            border: 3px solid var(--paper);
+        }
+        .tl-week {
+            font-family: var(--display);
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--wine);
+            margin-bottom: 8px;
+        }
+        .tl-item .prose { font-size: 17px; }
+        .tl-item .prose p { margin-bottom: 14px; }
+
+        /* ---- testimonial cards ---- */
+        .quote {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            padding: 22px 24px;
+            margin: 20px 0;
+        }
+        .quote-top { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+        .quote-av {
+            width: 40px; height: 40px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            color: #fff; font-weight: 700; font-size: 14px; flex-shrink: 0;
+        }
+        .quote-who { font-weight: 800; font-size: 14px; color: var(--ink); }
+        .quote-loc { font-size: 12.5px; color: var(--muted); }
+        .quote-stars { margin-left: auto; display: flex; gap: 1px; }
+        .quote-head {
+            font-family: var(--display);
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--wine);
+            line-height: 1.45;
+            margin-bottom: 10px;
+        }
+        .quote p { font-size: 15px; line-height: 1.65; color: var(--soft); }
+        .verified {
+            display: inline-flex; align-items: center; gap: 4px;
+            color: var(--teal); font-weight: 700; font-size: 12.5px; margin-top: 10px;
+        }
+
+        /* ---- comparison ---- */
+        .compare {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            font-size: 14.5px;
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+        .compare th {
+            background: var(--wine);
+            color: #fff;
+            padding: 12px 12px;
+            text-align: left;
+            font-weight: 700;
+            font-size: 13.5px;
+        }
+        .compare th:first-child { background: #6f6a64; }
+        .compare td {
+            padding: 11px 12px;
+            border-bottom: 1px solid var(--line-soft);
+            vertical-align: top;
+            line-height: 1.5;
+            color: var(--soft);
+        }
+        .compare tr:nth-child(even) td { background: var(--shade); }
+        .compare td:first-child { font-weight: 700; color: var(--ink); }
+        .no svg { fill: #b5473a; }
+
+        /* ---- summary box (replaces sidebar) ---- */
+        .summary {
+            background: var(--wine);
+            color: #f3e7ea;
+            border-radius: 6px;
+            padding: 26px 26px 24px;
+            margin: 38px 0;
+        }
+        .summary h4 {
+            font-family: var(--display);
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--gold);
+            margin-bottom: 14px;
+        }
+        .summary p { font-size: 15px; line-height: 1.7; margin-bottom: 16px; color: #ecdfe3; }
+        .summary ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; }
+        .summary li { font-size: 14px; font-weight: 600; display: flex; gap: 7px; align-items: flex-start; }
+        .summary li .icon svg { fill: var(--gold); }
+
+        /* ---- comments (forum style) ---- */
+        .thread { margin-top: 44px; border-top: 2px solid var(--line); padding-top: 24px; }
+        .thread-head { font-family: var(--display); font-size: 18px; font-weight: 700; color: var(--ink); }
+        .thread-sub { font-size: 13px; color: var(--muted); margin: 4px 0 22px; }
+        .post {
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            padding: 16px 18px;
+            margin-bottom: 14px;
+            background: var(--card);
+        }
+        .post-top { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+        .post-av {
+            width: 34px; height: 34px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            color: #fff; font-weight: 700; font-size: 13px; flex-shrink: 0;
+        }
+        .post-name { font-weight: 800; font-size: 13.5px; color: var(--ink); }
+        .post-when { font-size: 12px; color: var(--muted); }
+        .post-text { font-size: 14.5px; line-height: 1.6; color: var(--soft); }
+        .post-tools {
+            display: flex; gap: 16px; margin-top: 9px;
+            font-size: 12.5px; font-weight: 700; color: var(--muted);
+        }
+        .post-tools .up { color: var(--teal); }
+        .reply {
+            margin: 14px 0 0 26px;
+            border-left: 2px solid var(--line-soft);
+            border-radius: 0 6px 6px 0;
+            background: var(--shade);
+        }
+
+        /* ---- footer ---- */
+        .foot {
+            background: var(--wine-dark);
+            color: #cdb9bf;
+            padding: 34px 24px;
+            text-align: center;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+        .foot-legal { max-width: 820px; margin: 0 auto 20px; font-size: 12px; color: #b39aa1; line-height: 1.7; }
+        .foot-links { display: flex; justify-content: center; gap: 22px; margin-bottom: 12px; flex-wrap: wrap; }
+        .foot-links a { color: #e6d2d7; text-decoration: underline; font-size: 13px; }
+
+        /* ---- sticky dock ---- */
+        .dock {
+            position: fixed; bottom: 0; left: 0; right: 0;
+            background: rgba(67,24,37,0.97);
+            padding: 11px 18px;
+            text-align: center;
+            z-index: 1000;
+            display: none;
+            box-shadow: 0 -4px 18px rgba(0,0,0,0.25);
+        }
+        .dock.show { display: block; }
+        .dock .btn { font-size: 16px; padding: 14px 28px; max-width: 480px; }
+
+        @media (max-width: 640px) {
+            body { font-size: 16px; }
+            .title { font-size: 25px; }
+            .sec { font-size: 21px; }
+            .prose { font-size: 17px; }
+            .brand-name { font-size: 22px; }
+            .trust-strip { font-size: 12px; }
+            .trust-strip span { margin: 0 5px; }
+            .summary ul { grid-template-columns: 1fr; }
+            .compare { font-size: 12.5px; }
+            .compare th, .compare td { padding: 8px 8px; }
+            .btn { font-size: 15px; padding: 15px 20px; }
+            .quote-stars { margin-left: 0; width: 100%; margin-top: 4px; }
+            .quote-top { flex-wrap: wrap; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="adbar">Advertorial</div>
+
+<header class="brandbar">
+    <div class="brandbar-inner">
+        <div class="brand-name">Hearthside <em>Review</em></div>
+        <div class="brand-kicker">Aging Well &middot; Memory &amp; Family &middot; Living at Home</div>
+    </div>
+</header>
+
+<div class="trust-strip">
+    <span><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Live GPS Location</span>
+    <span><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Call-to-Answer Speaker</span>
+    <span><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Smart Wander Alerts</span>
+</div>
+
+<div class="crumbs">Home <span>&rsaquo;</span> Aging Parents <span>&rsaquo;</span> Wandering &amp; GPS Safety</div>
+
+<div class="wrap">
+
+    <span class="kicker">Wandering &amp; GPS Safety</span>
+    <h1 class="title">My 84-Year-Old Mom Drove to the Store and Vanished for Seven Hours &mdash; Then I Found the GPS Tracker Built for Seniors Who Wander</h1>
+
+    <div class="byline">
+        <div class="byline-badge">DM</div>
+        <div>
+            <div class="byline-name">Diane Marsh</div>
+            <div class="byline-role">Aging &amp; Family Columnist, Hearthside Review</div>
+        </div>
+    </div>
+
+    <div class="meta">
+        <span class="js-datetime"></span>
+        <span class="meta-dot"></span>
+        <span class="chip"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span> 9 min read</span>
+        <span class="meta-dot"></span>
+        <span class="chip"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></span> 187,340 views</span>
+    </div>
+
+    <figure class="figure">
+        <img src="img/03.webp" alt="An older woman at home with a cup of tea, warm afternoon light">
+        <figcaption>My mother, Rosie, at her own kitchen table &mdash; the life she refuses to give up.</figcaption>
+    </figure>
+
+    <div class="prose">
+        <p>The call came in at 4:40 on a Tuesday afternoon.</p>
+
+        <p>A highway patrol officer, phoning from a Walmart lot in a town I had to look up on a map. <em>&ldquo;Ma&rsquo;am, I&rsquo;m sitting here with a Rosemary Marsh. Are you her daughter?&rdquo;</em></p>
+
+        <p>My coffee went straight into the sink. <em>&ldquo;Yes &mdash; is she hurt? Where is she?&rdquo;</em></p>
+
+        <p><em>&ldquo;She&rsquo;s fine, ma&rsquo;am. Sitting in my patrol car with a cold water. We&rsquo;re in Joplin. She can&rsquo;t tell me how she got here, but she had a card in her purse with your number on it.&rdquo;</em></p>
+
+        <p>I lowered myself onto the kitchen tile. <strong>Joplin is seventy-one miles from my mother&rsquo;s front door.</strong></p>
+
+        <p>That morning, a little after 9:15, Mom had climbed into her car to drive to the Hy-Vee three blocks up the road for bread, milk, and a can of food for Biscuit, her cat. <em>Nothing else.</em> The same short errand she&rsquo;d run practically every week for the better part of four decades.</p>
+
+        <p>Roughly seven hours later, she was in a different county entirely.</p>
+
+        <p>The officer pieced it together afterward: a Walmart cashier stepping out for a cigarette had spotted an elderly woman behind the wheel of a parked Buick, engine cold, just gazing at the dashboard. She&rsquo;d apparently been sitting like that for over an hour. When the cashier walked over and asked if everything was alright, Mom told her, <em>&ldquo;I can&rsquo;t remember why I came here.&rdquo;</em></p>
+
+        <p>Later that night &mdash; after the two-and-a-half-hour drive each way to collect her, after I&rsquo;d sat beside her while she kept murmuring <em>&ldquo;I just can&rsquo;t make sense of how I got so far,&rdquo;</em> after I&rsquo;d finally settled her into her own bed and switched off the lamp &mdash;</p>
+
+        <p>I stood in her living room and asked myself the question I&rsquo;m still turning over more than a year later:</p>
+
+        <p><strong><em>What happens the day nobody happens to notice her?</em></strong></p>
+    </div>
+
+    <figure class="figure">
+        <img src="img/02.webp" alt="An older woman standing alone outdoors with an uncertain expression">
+        <figcaption>Six hours unaccounted for. She could have been anywhere.</figcaption>
+    </figure>
+
+    <div class="prose">
+        <p>I&rsquo;m Diane. I&rsquo;m 58. My mother is Rosemary &mdash; everyone calls her Rosie &mdash; and she has lived on her own in the same Springfield, Missouri house for thirty-nine years. The house I was raised in. The one my father added a sunroom to, board by board, the summer I turned twelve.</p>
+
+        <p>She has no intention of leaving it. No interest in assisted living. No willingness to move in with me &mdash; we attempted that for a couple of months after Dad died, and it nearly wore us both down to nothing.</p>
+
+        <p><em>&ldquo;I have my mornings, Diane. My garden. My choir. I&rsquo;m not ready to be shelved.&rdquo;</em></p>
+
+        <p>And here&rsquo;s the honest truth &mdash; she <strong>isn&rsquo;t.</strong> She still cooks for herself. Still hosts her canasta group on alternating Thursdays. Still tends her tomatoes. Still finishes two or three novels a week.</p>
+
+        <p>But she is 84. And after Joplin, her doctor said three letters that have shadowed every day since:</p>
+
+        <p><strong>MCI.</strong> Mild cognitive impairment. The front hallway of dementia.</p>
+
+        <p>Joplin wasn&rsquo;t the first warning. Only the one impossible to ignore.</p>
+    </div>
+
+    <h2 class="sec">The Number No One Warns You About With Aging Parents</h2>
+
+    <div class="prose">
+        <p>After Joplin, I came home and started reading everything I could find.</p>
+
+        <p>What I learned kept me up at night.</p>
+
+        <p>The Alzheimer&rsquo;s Association reports that <strong>roughly 6 in 10 people living with dementia will wander at some point</strong> &mdash; and plenty will do it more than once. It can begin surprisingly early, while the person still seems perfectly themselves to everyone around them.</p>
+
+        <p>And this is the sentence I can&rsquo;t shake:</p>
+
+        <p><strong>When a wandering senior isn&rsquo;t located within 24 hours, as many as half suffer serious harm or don&rsquo;t survive.</strong> Not because of the dementia itself &mdash; but from exposure, dehydration, a fall on unfamiliar ground, a road they shouldn&rsquo;t have crossed, or simply getting too cold, too hot, or too far to be reached in time.</p>
+
+        <p>Experts call it <strong>&ldquo;critical wandering.&rdquo;</strong> Every year, tens of thousands of older Americans are logged as missing persons &mdash; not because anyone took them, but because their own memory carried them somewhere they couldn&rsquo;t find their way back from.</p>
+
+        <p>My mother caught every lucky break in Joplin. The cashier looked twice. The officer was patient. The number card my brother had laminated years earlier was still legible.</p>
+
+        <p>Lying awake that night, one thought turned my stomach:</p>
+
+        <div class="drop">Mom made it home on a string of coincidences &mdash; a stranger on a smoke break, a kind officer who called instead of driving off, an old card that hadn&rsquo;t worn away. And coincidence is not a plan.</div>
+    </div>
+
+    <figure class="figure">
+        <img src="img/07.webp" alt="A phone screen showing an alert that reads 'Mom is at an Unknown location'">
+        <figcaption>The alert I would have given anything to receive at 9:30 that morning.</figcaption>
+    </figure>
+
+    <h2 class="sec">I Tried Everything I Could Think Of. Almost None of It Held.</h2>
+
+    <div class="prose">
+        <p><strong>First came the daily check-in calls.</strong></p>
+
+        <p>I phoned Mom every morning at nine and every evening at seven. My brother Greg covered the weekends. We had a rhythm.</p>
+
+        <p>The flaw? Joplin unfolded <em>in between</em> two calls. She left for the store around 9:15 &mdash; minutes after we&rsquo;d said goodbye &mdash; and I had no idea she was gone until the officer rang at 4:40. <strong>Seven blank hours.</strong></p>
+
+        <p>Phone calls aren&rsquo;t a safety net. They&rsquo;re a worry-management ritual. <strong>They soothe us. They don&rsquo;t protect her.</strong></p>
+
+        <p><strong>Next, Find My iPhone.</strong></p>
+
+        <p>I bought Mom a smartphone (her old flip phone couldn&rsquo;t be tracked) and walked her through it. Set up Find My, added myself, showed her how to keep it charged.</p>
+
+        <p>It worked beautifully &mdash; right up until she started leaving it on the counter. Twice the first week. Then a third time. <em>&ldquo;Diane, that phone is too heavy for my handbag. I can&rsquo;t lug it everywhere.&rdquo;</em></p>
+
+        <p>Here&rsquo;s the trap nobody mentions: a phone can only track someone who remembers to carry the phone. <strong>Memory loss is exactly why you need tracking &mdash; and exactly why the phone gets left behind.</strong></p>
+
+        <p><strong>Then the Apple Watch.</strong></p>
+
+        <p>This one nearly worked. I bought the watch, paid the extra ten dollars a month for cellular, and taught her to wear it.</p>
+
+        <p>Three problems surfaced inside a month:</p>
+
+        <p><strong>One:</strong> the battery gives up after about 18 hours. She had to charge it nightly. She kept forgetting.</p>
+
+        <p><strong>Two:</strong> she couldn&rsquo;t work it. <em>&ldquo;Diane, the screen&rsquo;s too small. I keep dialing Betty from choir by accident.&rdquo;</em></p>
+
+        <p><strong>Three:</strong> it simply wasn&rsquo;t made for someone with memory loss. It&rsquo;s a fitness gadget for tech-comfortable adults. No alert when she drifted somewhere unexpected. No way for me to reach <em>her</em> &mdash; she had to reach me.</p>
+
+        <p>Four hundred and twenty-nine dollars ended up in a kitchen drawer, right next to the untouched alert pendant from years before.</p>
+
+        <p><strong>Then, the medical alert pendant.</strong></p>
+
+        <p>I gave it another shot. Different company this time. <strong>$49.95 a month, $599 up front, a two-year commitment.</strong></p>
+
+        <p>She wore it for eleven days.</p>
+
+        <p>By the twelfth, she&rsquo;d &ldquo;forgotten&rdquo; to clip it back on after her shower.</p>
+
+        <p><em>&ldquo;Diane, it makes me feel watched. Like a patient. I&rsquo;m not a patient &mdash; I&rsquo;m your mother. I won&rsquo;t wear a blinking button that tells every guest I&rsquo;m one slip away from a nursing home.&rdquo;</em></p>
+
+        <p>That&rsquo;s when a hard lesson landed, one I don&rsquo;t think most of us grasp:</p>
+
+        <p><strong>Pride is its own safety hazard.</strong></p>
+
+        <p>Our parents spent whole lifetimes being capable &mdash; raising us, working, keeping households running. Being reduced to something monitored and alarmed feels humiliating. So the pendant comes off. Into the drawer it goes. <strong>And then they wander.</strong></p>
+    </div>
+
+    <figure class="figure">
+        <img src="img/06.webp" alt="An older couple standing together in their kitchen">
+        <figcaption>Every device we tried ended up abandoned in a drawer within weeks.</figcaption>
+    </figure>
+
+    <div class="prose">
+        <p>I was out of ideas. Out of patience with my own churning nerves. Out of arguments for believing Mom could keep living on her own.</p>
+
+        <p>And honestly &mdash; that last one frightened me most. Because I knew what being told to leave her home would do to her. <strong>It would hollow her out.</strong></p>
+
+        <p>Then, at a Fourth of July cookout, my sister-in-law Paula said one thing that shifted everything.</p>
+    </div>
+
+    <h2 class="sec">My Sister-in-Law Said One Sentence That Changed Everything</h2>
+
+    <div class="prose">
+        <p>Paula is a home-health nurse. She&rsquo;s seen the whole spectrum. When she talks about keeping older people safe, I stop and listen.</p>
+
+        <p>We were out on the back porch after the burgers. I was unloading it all on her &mdash; the Joplin disappearance, the ditched pendant, the phone marooned on the counter, the pricey watch nobody used.</p>
+
+        <p>She thought for a second. Then she said:</p>
+
+        <p><em>&ldquo;Diane, the families on my rounds gave up on those old pendants years ago. There&rsquo;s a whole different kind of device now &mdash; made specifically for people with memory loss.&rdquo;</em></p>
+
+        <p>I leaned in.</p>
+
+        <p><em>&ldquo;It&rsquo;s a little wearable &mdash; goes on the wrist, or clips inside her clothes. Live GPS, all day long &mdash; you can pull up where she is on your phone whenever you want. The moment she strays off a familiar route or turns up somewhere new, you get a notification right then. Not seven hours after.&rdquo;</em></p>
+
+        <p>She paused.</p>
+
+        <p><em>&ldquo;And the piece that matters most for someone like Rosie&hellip;&rdquo;</em></p>
+
+        <p><em>&ldquo;You can call her on it like a phone, and it answers by itself &mdash; she doesn&rsquo;t touch a thing. So when she&rsquo;s turned around and scared, you don&rsquo;t sit there hoping she remembers how to dial. You just call, and you&rsquo;re talking to her, right there on her wrist.&rdquo;</em></p>
+
+        <p>For the first time in months, something in my chest let go.</p>
+
+        <p><em>&ldquo;What&rsquo;s it called?&rdquo;</em></p>
+
+        <p><strong><em>&ldquo;AngelSense,&rdquo;</em></strong> she said. <em>&ldquo;Look it up tonight. I&rsquo;ve pointed eleven families with a parent losing memory toward it. Every one of them tells me the same thing: they finally sleep.&rdquo;</em></p>
+    </div>
+
+    <figure class="figure">
+        <img src="img/01.webp" alt="Two women talking quietly and warmly together">
+        <figcaption>One porch conversation with Paula is the reason my mother is still home today.</figcaption>
+    </figure>
+
+    <h2 class="sec">What I Read That Night Made Me Order It Before Bed</h2>
+
+    <div class="prose">
+        <p>I sat at my kitchen table with a glass of wine and spent two and a half hours reading about <strong>AngelSense.</strong></p>
+
+        <p>It was built by a father whose son was on the autism spectrum and prone to wandering. Nothing on the market did what he needed, so he made it himself. Today that same technology protects tens of thousands of people &mdash; children with autism, adults with Down syndrome, and seniors with dementia.</p>
+
+        <p><strong>It was the only consumer GPS device I could find that was genuinely designed for people with cognitive impairment</strong> &mdash; not athletes, not commuters, not gym regulars who strap one on as an afterthought.</p>
+    </div>
+
+    <figure class="figure">
+        <img src="img/producto.webp" alt="The AngelSense GPS device shown next to its companion phone app">
+        <figcaption>The AngelSense wearable and the app the whole family watches from.</figcaption>
+    </figure>
+
+    <div class="prose">
+        <p>Here&rsquo;s what it actually does, in plain terms:</p>
+    </div>
+
+    <div class="steps">
+        <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-body">
+                <div class="step-head">Live GPS, all day long</div>
+                <p>Open the app and see exactly where she is on a map, refreshing every few seconds. Not &ldquo;last seen two hours ago.&rdquo; <strong>Right now, this second.</strong></p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-body">
+                <div class="step-head">Call-to-answer two-way speaker</div>
+                <p>This is the part that sold me. You call from your phone and the device <strong>picks up on its own</strong> &mdash; she presses nothing. You talk, she hears you clearly, she talks back. If she&rsquo;s lost or frightened, you&rsquo;re in her ear within seconds.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-body">
+                <div class="step-head">Smart wandering alerts</div>
+                <p>It learns her ordinary routines &mdash; the drive to Hy-Vee, to choir, to her friend Joan&rsquo;s house. Stray somewhere new, linger too long, or take an odd route, and <strong>your phone buzzes immediately.</strong> No need to be watching the app.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num">4</div>
+            <div class="step-body">
+                <div class="step-head">Indoor location, not just outdoor</div>
+                <p>Most trackers go dark inside buildings. AngelSense uses Wi-Fi signals to keep locating her indoors &mdash; her own home, the senior center, the clinic. <strong>You can see which room she&rsquo;s in.</strong></p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num">5</div>
+            <div class="step-body">
+                <div class="step-head">An SOS button on the device</div>
+                <p>One simple button she can press for help. It reaches you and anyone else you&rsquo;ve added to her circle.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num">6</div>
+            <div class="step-body">
+                <div class="step-head">Several guardians at once</div>
+                <p>My brother Greg, my daughter Nina, and I are all set up. <strong>Whoever&rsquo;s nearest, whoever&rsquo;s awake, whoever sees the alert first can act.</strong> The load doesn&rsquo;t rest on one person.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num">7</div>
+            <div class="step-body">
+                <div class="step-head">Arrival notifications</div>
+                <p>When she&rsquo;s heading home from the store, the app tells me when she should arrive. If she doesn&rsquo;t, I know in minutes &mdash; not seven hours later.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num">8</div>
+            <div class="step-body">
+                <div class="step-head">Actually made to be worn</div>
+                <p>Comes as a clip-on that tucks under clothing, or as a watch &mdash; whichever your loved one will accept. <strong>The company reports a 95%+ wear rate</strong>, unheard of in this category, versus the pendants sitting in drawers across the country.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="prose">
+        <p>And the company itself: their support line is staffed by people whose own family members wear AngelSense every day. <strong>You&rsquo;re not reaching a script-reading call center. You&rsquo;re reaching another caregiver.</strong></p>
+    </div>
+
+    <div class="offer" id="cta-1">
+        <div class="offer-kicker">See If AngelSense Fits Your Loved One</div>
+        <img src="img/producto.webp" alt="AngelSense GPS device with companion smartphone app" class="offer-img">
+        <a href="https://www.angelsense.com/gps-tracker-for-elderly/?utm_source=caregiver_journal&amp;utm_medium=native&amp;utm_campaign=presell_reloj&amp;ref=alejandrita3125" class="btn">See AngelSense for Seniors &rarr;</a>
+        <div class="note">
+            <strong>Update (<span class="js-date-short"></span>):</strong> AngelSense is currently running a free-device promotion for qualifying families. Availability is limited &mdash; we suggest checking the official site directly.
+        </div>
+    </div>
+
+    <h2 class="sec">Where AngelSense Parts Ways With Everything Else We Tried</h2>
+
+    <div class="steps">
+        <div class="step">
+            <div class="step-num"><span class="icon icon-check" style="width:20px;height:20px;"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span></div>
+            <div class="step-body">
+                <div class="step-head">Built for memory loss &mdash; not repurposed from a fitness watch</div>
+                <p>An Apple Watch is a fitness tracker that can also dial 911. AngelSense is a wander-prevention device first, last, and always. Every feature assumes the wearer may not remember how to use it. <strong>That distinction matters more than I can put into words.</strong></p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num"><span class="icon icon-check" style="width:20px;height:20px;"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span></div>
+            <div class="step-body">
+                <div class="step-head">The speaker answers itself &mdash; you call her, she doesn&rsquo;t call you</div>
+                <p>Every other device waits for the wearer to press something for help. <strong>That&rsquo;s precisely the wrong design for memory loss.</strong> A confused person can&rsquo;t troubleshoot a button. AngelSense flips it: <em>you</em> place the call, it answers on its own, you&rsquo;re speaking to her in seconds. The first time you hear your mother&rsquo;s voice come through her own wrist, the worry changes shape.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num"><span class="icon icon-check" style="width:20px;height:20px;"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span></div>
+            <div class="step-body">
+                <div class="step-head">Alerts the moment she leaves a familiar place</div>
+                <p>I don&rsquo;t sit refreshing an app all day. The system learns Mom&rsquo;s patterns &mdash; her route to Hy-Vee, her Thursday canasta, her Sunday choir. Go somewhere unexpected, take a wrong turn, or stay too long, and <strong>my phone buzzes within minutes.</strong> Not hours.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num"><span class="icon icon-check" style="width:20px;height:20px;"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span></div>
+            <div class="step-body">
+                <div class="step-head">Tracking that follows her indoors</div>
+                <p>Walk into a Walgreens and most trackers lose the signal. AngelSense uses Wi-Fi positioning to keep locating her inside &mdash; <strong>the clinic, the senior center, her own bedroom.</strong></p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num"><span class="icon icon-check" style="width:20px;height:20px;"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span></div>
+            <div class="step-body">
+                <div class="step-head">The whole family can be guardians</div>
+                <p>Greg, Nina, and I all get the same alerts. Whoever&rsquo;s closest or free responds. <strong>The weight of caregiving no longer sits on one set of shoulders.</strong> If Greg catches it first, he handles it. If I&rsquo;m in a meeting, Nina steps in.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num"><span class="icon icon-check" style="width:20px;height:20px;"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span></div>
+            <div class="step-body">
+                <div class="step-head">She picks the format she&rsquo;ll actually wear</div>
+                <p>Some seniors will wear a watch. Some won&rsquo;t. It comes as a clip-on that hides under clothing or a tidy watch &mdash; you choose what she&rsquo;ll accept. <strong>More than 95% of users wear theirs daily.</strong> That figure is unheard of here.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num"><span class="icon icon-check" style="width:20px;height:20px;"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span></div>
+            <div class="step-body">
+                <div class="step-head">Support staff who are caregivers themselves</div>
+                <p>It sounds like marketing until you actually call. The company hires people whose own loved ones wear AngelSense. <strong>When you phone about a problem, you&rsquo;re talking to someone who has lived it</strong> &mdash; not a script on the far side of the world.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num"><span class="icon icon-check" style="width:20px;height:20px;"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span></div>
+            <div class="step-body">
+                <div class="step-head">You set it up before you ever hand it over</div>
+                <p>Everything is configured from your own phone. You give her a watch (or clip a small device into her clothing) and say, <em>&ldquo;This lets me call and check on you.&rdquo;</em> That&rsquo;s the whole conversation. <strong>No app to learn, no phone to charge, no password, no button to remember.</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="sec">What the First Month With Mom Wearing It Looked Like</h2>
+
+    <div class="timeline">
+        <div class="tl-item">
+            <div class="tl-week">Week 1 &mdash; She Actually Wore It</div>
+            <div class="prose">
+                <p>This sounds trivial. It isn&rsquo;t. The pendant hit a 100% non-wear rate inside two weeks. The Apple Watch inside four. <strong>AngelSense had a 100% wear rate from day one.</strong></p>
+                <p>I asked her about it after the first week. <em>&ldquo;Diane, it&rsquo;s a watch. I&rsquo;ve worn one every day since 1964. This one just does more.&rdquo;</em> That was the entire discussion.</p>
+            </div>
+        </div>
+        <div class="tl-item">
+            <div class="tl-week">Week 2 &mdash; The First Real Save</div>
+            <div class="prose">
+                <p>Mom drove to canasta on a Thursday &mdash; the same trip she&rsquo;d made every other week for nine years. Should&rsquo;ve been twelve minutes.</p>
+                <p>Thirty-five minutes after she left, my phone lit up: <strong>&ldquo;Mom is at an Unknown location.&rdquo;</strong> I opened the app. She was three streets past Joan&rsquo;s, pulled over on a road she&rsquo;d never driven.</p>
+                <p>I called through the watch. It answered on its own. I heard her breathing. <em>&ldquo;Mom? It&rsquo;s Diane. Are you okay?&rdquo;</em> &mdash; <em>&ldquo;Diane? Where are you? How are you in my ear?&rdquo;</em></p>
+                <p>I told her she was three streets past Joan&rsquo;s, asked her to read me a street sign, pulled up the map, and stayed on the line the four minutes it took to reach Joan&rsquo;s driveway. Joan came out to the car. I heard them hug through the speaker.</p>
+            </div>
+        </div>
+        <div class="tl-item">
+            <div class="tl-week">Weeks 3 &amp; 4 &mdash; Something Happened to Me</div>
+            <div class="prose">
+                <p>I started sleeping through the night.</p>
+                <p>For more than a year &mdash; ever since Joplin &mdash; I&rsquo;d been jolting awake at 3 a.m., every night, with a cold weight in my chest, groping for my phone to see if Mom had called.</p>
+                <p>By the third week with the watch, I realized I&rsquo;d slept until 6:30 without once checking. I mentioned it to my husband Ray at breakfast. <em>&ldquo;You&rsquo;ve been sleeping differently,&rdquo;</em> he said. <em>&ldquo;Calmer. I noticed last week &mdash; didn&rsquo;t want to say it and jinx it.&rdquo;</em> I hadn&rsquo;t understood, until that moment, <strong>how much I&rsquo;d been carrying.</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <figure class="figure">
+        <img src="img/04.webp" alt="A hand holding a phone with an incoming call from Mom">
+        <figcaption>Now, when the alert comes, I can be talking to her within seconds.</figcaption>
+    </figure>
+
+    <div class="offer" id="offer-trigger">
+        <div class="offer-kicker">Don&rsquo;t Wait for the Next Joplin</div>
+        <div class="offer-bullets">
+            <p>I let eighteen months slip between Mom&rsquo;s first small memory lapse and the day she ended up in another county. I kept telling myself there was time. <strong>If you&rsquo;re reading this, please don&rsquo;t repeat my mistake.</strong> AngelSense is the only consumer GPS device I&rsquo;ve found that was truly designed for someone with memory loss &mdash; and the only one I&rsquo;d trust with my mother&rsquo;s life.</p>
+        </div>
+        <a href="https://www.angelsense.com/gps-tracker-for-elderly/?utm_source=caregiver_journal&amp;utm_medium=native&amp;utm_campaign=presell_reloj&amp;ref=alejandrita3125" class="btn">See AngelSense Pricing &rarr;</a>
+        <div class="note">
+            <strong>Update (<span class="js-date-short"></span>):</strong> AngelSense is shipping nationwide with a free-device promotion for qualifying families. Stock and pricing can change &mdash; check the official site for current availability.
+        </div>
+    </div>
+
+    <h2 class="sec">What Other Adult Children Are Saying</h2>
+
+    <div class="quote">
+        <div class="quote-top">
+            <div class="quote-av" style="background:#5b2333;">AD</div>
+            <div>
+                <div class="quote-who">Anthony D.</div>
+                <div class="quote-loc">53 &middot; Sarasota, FL</div>
+            </div>
+            <div class="quote-stars"><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+        </div>
+        <div class="quote-head">&ldquo;Dad slipped out at 2 a.m. We had him home in 45 minutes.&rdquo;</div>
+        <p>My father has early-stage Alzheimer&rsquo;s and lives with my mother. One night he got up, dressed, and walked out the front door at two in the morning. By the time Mom woke at five, he&rsquo;d been gone for hours. Without AngelSense we&rsquo;d have called the police and waited. Instead we opened the app, saw him sitting outside a 24-hour gas station two miles away, called him through the watch, and my brother went to get him. Shaken but unharmed. I can&rsquo;t put a price on what that night could have been.</p>
+        <span class="verified"><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Verified Buyer</span>
+    </div>
+
+    <div class="quote">
+        <div class="quote-top">
+            <div class="quote-av" style="background:#1c6b6b;">CS</div>
+            <div>
+                <div class="quote-who">Carol S.</div>
+                <div class="quote-loc">56 &middot; Rochester, MN</div>
+            </div>
+            <div class="quote-stars"><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+        </div>
+        <div class="quote-head">&ldquo;At last, something Mom doesn&rsquo;t take off.&rdquo;</div>
+        <p>We tried the pendant route twice. Mom (79) refused to wear it after a few days each time &mdash; said it embarrassed her in front of friends. She wears the AngelSense clip-on tucked in the waistband of her slacks and forgets it&rsquo;s even there. Four months straight now. The day she got turned around at the mall, I called her through it and walked her to the food court where my husband picked her up. She said I was her guardian angel. I nearly wept.</p>
+        <span class="verified"><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Verified Buyer</span>
+    </div>
+
+    <div class="quote">
+        <div class="quote-top">
+            <div class="quote-av" style="background:#a8842c;">DM</div>
+            <div>
+                <div class="quote-who">Denise M.</div>
+                <div class="quote-loc">49 &middot; Albuquerque, NM</div>
+            </div>
+            <div class="quote-stars"><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+        </div>
+        <div class="quote-head">&ldquo;Now our whole family shares the weight.&rdquo;</div>
+        <p>I&rsquo;m the main caregiver for my mother, but I have three siblings scattered across different states. Before AngelSense, I was the only one who&rsquo;d get the panicked call from a neighbor. Now we&rsquo;re all guardians in the app. My brother in Portland handled the last alert because he happened to check his phone first. The mental load went from one person to four. That alone probably saved my marriage.</p>
+        <span class="verified"><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Verified Buyer</span>
+    </div>
+
+    <div class="quote">
+        <div class="quote-top">
+            <div class="quote-av" style="background:#431825;">SL</div>
+            <div>
+                <div class="quote-who">Susan L.</div>
+                <div class="quote-loc">52 &middot; Providence, RI</div>
+            </div>
+            <div class="quote-stars"><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span class="icon icon-star"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+        </div>
+        <div class="quote-head">&ldquo;The first time I called her through the watch, I cried.&rdquo;</div>
+        <p>I&rsquo;m an only child and my mother lives 500 miles from me. The first time I called her on the AngelSense and heard her say &ldquo;Hello?&rdquo; without needing to know how to answer &mdash; I sat in my car in a parking lot and cried for ten minutes. I&rsquo;d carried the fear of not being able to reach her for two years. It lifted in a single call.</p>
+        <span class="verified"><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Verified Buyer</span>
+    </div>
+
+    <h2 class="sec">Why Most Adult Children Have Never Heard of It</h2>
+
+    <div class="prose">
+        <p>It&rsquo;s a fair question. The answer is uncomfortable but simple:</p>
+
+        <p><strong>The big medical-alert brands pour an estimated $40 million a year into television advertising.</strong> Their spots run through daytime news, soaps, and game shows &mdash; the programming that lands in front of anxious seniors and their grown children. They have an enormous voice because they have an enormous stream of monthly subscriptions to protect.</p>
+
+        <p>AngelSense began as one father&rsquo;s effort to keep his autistic son safe. It spread by word of mouth through caregiving circles &mdash; autism support groups, dementia forums, home-health nurse networks. <strong>You hear about it from a sister-in-law who&rsquo;s a nurse, or a friend whose mother just got lost, or an article like this one.</strong></p>
+
+        <p>The medical-alert industry collected north of <strong>$8.6 billion in subscription revenue last year.</strong> A device that genuinely works for memory loss &mdash; one that solves &ldquo;wandering&rdquo; instead of only watching for &ldquo;falls&rdquo; &mdash; is a direct threat to that model.</p>
+
+        <p>Read that again: <strong>the device built for today&rsquo;s reality of dementia care is rarely the one you see advertised on TV.</strong></p>
+    </div>
+
+    <h2 class="sec">How AngelSense Stacks Up Against What You&rsquo;ve Likely Already Tried</h2>
+
+    <table class="compare">
+        <thead>
+            <tr>
+                <th></th>
+                <th>AngelSense</th>
+                <th>Apple Watch</th>
+                <th>Alert Pendant</th>
+                <th>Find My iPhone</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Built for memory loss</td>
+                <td><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Yes &mdash; made for it</td>
+                <td><span class="icon no"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></span> Fitness device</td>
+                <td><span class="icon no"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></span> Falls only</td>
+                <td><span class="icon no"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></span> Generic tracking</td>
+            </tr>
+            <tr>
+                <td>You can call HER, auto-answer</td>
+                <td><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Yes</td>
+                <td><span class="icon no"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></span> She must accept</td>
+                <td><span class="icon no"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></span> No</td>
+                <td><span class="icon no"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></span> No</td>
+            </tr>
+            <tr>
+                <td>Wandering / unfamiliar-place alerts</td>
+                <td><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Smart, automatic</td>
+                <td>Manual geofence only</td>
+                <td><span class="icon no"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></span> No</td>
+                <td>Manual setup</td>
+            </tr>
+            <tr>
+                <td>Indoor location tracking</td>
+                <td><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Wi-Fi based</td>
+                <td>Limited</td>
+                <td><span class="icon no"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></span> No</td>
+                <td>Limited</td>
+            </tr>
+            <tr>
+                <td>Multi-guardian / shared family alerts</td>
+                <td><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Built in</td>
+                <td>Family Sharing</td>
+                <td>One contact only</td>
+                <td>Family Sharing</td>
+            </tr>
+            <tr>
+                <td>Worn even by users with memory loss</td>
+                <td><strong>95%+ wear rate</strong></td>
+                <td>Often abandoned</td>
+                <td>Frequently refused</td>
+                <td>Phone left behind</td>
+            </tr>
+            <tr>
+                <td>Support staff are family caregivers</td>
+                <td><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Yes</td>
+                <td><span class="icon no"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></span> No</td>
+                <td>Call center</td>
+                <td><span class="icon no"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></span> No support</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="summary">
+        <h4>The Short Version</h4>
+        <p><strong>AngelSense</strong> is a live-GPS device made specifically for seniors with memory loss &mdash; pairing continuous location, smart wandering alerts, and a call-to-answer two-way speaker in a discreet wearable the whole family can watch from anywhere.</p>
+        <ul>
+            <li><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Real-Time GPS</li>
+            <li><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Call-to-Answer Speaker</li>
+            <li><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Smart Wander Alerts</li>
+            <li><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Indoor Wi-Fi Tracking</li>
+            <li><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Multiple Guardians</li>
+            <li><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> Watch or Clip-On</li>
+        </ul>
+        <a href="https://www.angelsense.com/gps-tracker-for-elderly/?utm_source=caregiver_journal&amp;utm_medium=native&amp;utm_campaign=presell_reloj&amp;ref=alejandrita3125" class="btn" style="margin-top:22px;background:var(--gold);">See Pricing &amp; Availability &rarr;</a>
+    </div>
+
+    <div class="offer">
+        <div class="offer-kicker">Ready to Stop Worrying?</div>
+        <div class="offer-bullets">
+            <p><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> <strong>Real-time GPS</strong> &mdash; see where she is any time, from any phone</p>
+            <p><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> <strong>Call-to-answer speaker</strong> &mdash; ring her, hear her in seconds</p>
+            <p><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> <strong>Smart wander alerts</strong> &mdash; instant notice when she leaves familiar ground</p>
+            <p><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> <strong>Indoor tracking</strong> &mdash; keeps working inside buildings, not just outside</p>
+            <p><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> <strong>Multiple guardians</strong> &mdash; the whole family can respond, not just you</p>
+            <p><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> <strong>Watch or clip-on</strong> &mdash; she chooses what she&rsquo;ll actually wear</p>
+            <p><span class="icon icon-check"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6L9 17l-5-5 1.41-1.41L9 14.17 18.59 4.59z"/></svg></span> <strong>Built for memory loss</strong> &mdash; not repurposed from a fitness watch</p>
+        </div>
+        <img src="img/producto.webp" alt="AngelSense GPS device with companion smartphone app" class="offer-img">
+        <a href="https://www.angelsense.com/gps-tracker-for-elderly/?utm_source=caregiver_journal&amp;utm_medium=native&amp;utm_campaign=presell_reloj&amp;ref=alejandrita3125" class="btn">Check AngelSense Availability &rarr;</a>
+        <div class="note">
+            <strong>Editor&rsquo;s Note (<span class="js-date-short"></span>):</strong> Since this article first went up, reader response has been overwhelming. AngelSense currently offers a free-device promotion for qualifying families. Pricing and availability can change &mdash; check the official site for current details.
+        </div>
+        <div class="stock">Currently available as of <span class="js-date-full"></span></div>
+    </div>
+
+    <h2 class="sec">My Mom Left Me a Voice Message Last Tuesday</h2>
+
+    <div class="prose">
+        <p>It arrived through the AngelSense app. She&rsquo;d figured out the SOS button entirely on her own &mdash; not for an emergency, just to try it.</p>
+
+        <p>The recording ran fifteen seconds. <em>&ldquo;Diane, it&rsquo;s your mother. I&rsquo;m at Joan&rsquo;s. We&rsquo;re having sandwiches. I love you. Goodbye.&rdquo;</em></p>
+
+        <p>I was in a meeting. I read the alert, played the message, and stepped out to the hallway for a minute and a half.</p>
+
+        <p>That tiny message is everything I&rsquo;ve wanted for the last two years.</p>
+
+        <p>Not that Mom will stop getting confused &mdash; I can&rsquo;t prevent that. Memory loss happens. Eighty-four-year-old brains do eighty-four-year-old things.</p>
+
+        <p>What I wanted was the <strong>certainty</strong> that if she got lost, I&rsquo;d know. <em>Right away.</em> Not seven hours later when a stranger notices her in a parking lot.</p>
+
+        <p>I think about all of it &mdash; the calls, the smartphones, the rejected pendant, the idle watch, the eighteen hundred dollars my brother handed a company for a service Mom wouldn&rsquo;t wear. I think about Joplin. I think about every parent and grandparent who wasn&rsquo;t found by a kind stranger on a break.</p>
+
+        <p>And I think about every adult child I know &mdash; my brother, my friends, my coworkers, everyone I&rsquo;ve ever had a hushed kitchen-table talk with about an aging parent &mdash; who is exactly where I stood two years ago.</p>
+
+        <p><strong>If you&rsquo;re reading this, and your mother or father lives alone with even the first hints of memory loss, and you keep telling yourself <em>&ldquo;there&rsquo;s still time&rdquo;</em>:</strong></p>
+
+        <p>There might not be.</p>
+
+        <p>I waited eighteen months. We nearly didn&rsquo;t get her back. <strong>Please don&rsquo;t wait.</strong></p>
+    </div>
+
+    <figure class="figure">
+        <img src="img/05.webp" alt="A phone showing the AngelSense app with a 'Mom is here' pin on a map">
+        <figcaption>These three words &mdash; &ldquo;Mom is here&rdquo; &mdash; are the peace I&rsquo;d been missing for two years.</figcaption>
+    </figure>
+
+    <div class="thread">
+        <div class="thread-head">74 Comments</div>
+        <div class="thread-sub">Comments are closed.</div>
+
+        <div class="post">
+            <div class="post-top">
+                <div class="post-av" style="background:#5a6f50;">KB</div>
+                <div>
+                    <div class="post-name">Kathy B.</div>
+                    <div class="post-when">3 days ago</div>
+                </div>
+            </div>
+            <div class="post-text">My dad wandered off from a family cookout last summer and was missing for three hours before we found him. He had no clue where he was. I read this twice and ordered AngelSense the same afternoon. Wish I&rsquo;d had it back then.</div>
+            <div class="post-tools"><span class="up">&#9650; 94</span><span>Reply</span></div>
+
+            <div class="post reply">
+                <div class="post-top">
+                    <div class="post-av" style="background:#5b2333;">DM</div>
+                    <div>
+                        <div class="post-name">Diane Marsh</div>
+                        <div class="post-when">3 days ago</div>
+                    </div>
+                </div>
+                <div class="post-text">Kathy &mdash; I&rsquo;m so sorry about your dad. Those hours of not knowing are the part no one talks about. I&rsquo;m glad you ordered one.</div>
+                <div class="post-tools"><span class="up">&#9650; 29</span><span>Reply</span></div>
+            </div>
+        </div>
+
+        <div class="post">
+            <div class="post-top">
+                <div class="post-av" style="background:#4a6e8a;">FH</div>
+                <div>
+                    <div class="post-name">Frank H.</div>
+                    <div class="post-when">4 days ago</div>
+                </div>
+            </div>
+            <div class="post-text">I&rsquo;m a retired EMT. The number of &ldquo;found wandering&rdquo; runs I made for elderly folks gone for hours &mdash; you wouldn&rsquo;t believe it. Most weren&rsquo;t found by police; they were found by strangers who happened to notice. A device that alerts the family minutes after a wrong turn would have changed dozens of outcomes I saw firsthand. Good to see this finally within reach.</div>
+            <div class="post-tools"><span class="up">&#9650; 176</span><span>Reply</span></div>
+        </div>
+
+        <div class="post">
+            <div class="post-top">
+                <div class="post-av" style="background:#8a5a3c;">GP</div>
+                <div>
+                    <div class="post-name">Gary P.</div>
+                    <div class="post-when">5 days ago</div>
+                </div>
+            </div>
+            <div class="post-text">Question: my mother won&rsquo;t wear a watch. Does the clip-on really stay hidden? Worried she&rsquo;ll find it and pull it off.</div>
+            <div class="post-tools"><span class="up">&#9650; 23</span><span>Reply</span></div>
+
+            <div class="post reply">
+                <div class="post-top">
+                    <div class="post-av" style="background:#7a8a6b;">MK</div>
+                    <div>
+                        <div class="post-name">Marlene K.</div>
+                        <div class="post-when">4 days ago</div>
+                    </div>
+                </div>
+                <div class="post-text">Gary &mdash; we use the clip-on for my husband. It sits inside his waistband. He hasn&rsquo;t noticed it in six months. Hope that helps.</div>
+                <div class="post-tools"><span class="up">&#9650; 44</span><span>Reply</span></div>
+            </div>
+        </div>
+
+        <div class="post">
+            <div class="post-top">
+                <div class="post-av" style="background:#a8842c;">NR</div>
+                <div>
+                    <div class="post-name">Nancy R.</div>
+                    <div class="post-when">6 days ago</div>
+                </div>
+            </div>
+            <div class="post-text">I cancelled the medical-alert subscription this morning. Three years, nearly $1,800, and Mom hadn&rsquo;t worn the pendant for two of them. Switching to AngelSense. Wish I&rsquo;d done it sooner. Thank you for writing this.</div>
+            <div class="post-tools"><span class="up">&#9650; 151</span><span>Reply</span></div>
+        </div>
+
+        <div class="post">
+            <div class="post-top">
+                <div class="post-av" style="background:#34495e;">RA</div>
+                <div>
+                    <div class="post-name">Ruth A.</div>
+                    <div class="post-when">1 week ago</div>
+                </div>
+            </div>
+            <div class="post-text">I&rsquo;m 73 and in the early stages myself. I bought one for me before my kids could push me into something I&rsquo;d hate. The fact that they can call me through it &mdash; and I don&rsquo;t have to do a thing &mdash; is what made me say yes. I keep my independence, they keep their peace of mind. Good product.</div>
+            <div class="post-tools"><span class="up">&#9650; 128</span><span>Reply</span></div>
+        </div>
+
+        <div class="post">
+            <div class="post-top">
+                <div class="post-av" style="background:#1c6b6b;">SW</div>
+                <div>
+                    <div class="post-name">Steve W.</div>
+                    <div class="post-when">1 week ago</div>
+                </div>
+            </div>
+            <div class="post-text">My mother-in-law has early dementia and has wandered three times in the last year. We&rsquo;ve had AngelSense four months. It&rsquo;s alerted us twice &mdash; both times we had her home within twenty minutes, and one of those would&rsquo;ve been hours otherwise. Every adult child of an aging parent should know this exists.</div>
+            <div class="post-tools"><span class="up">&#9650; 139</span><span>Reply</span></div>
+        </div>
+
+        <div class="post">
+            <div class="post-top">
+                <div class="post-av" style="background:#7a3e2a;">JT</div>
+                <div>
+                    <div class="post-name">Joanne T.</div>
+                    <div class="post-when">1 week ago</div>
+                </div>
+            </div>
+            <div class="post-text">Diane &mdash; this made me cry. My mom is 84 and lives 500 miles away. I&rsquo;ve been losing sleep over exactly this. Thank you for putting into words what so many of us are feeling. Ordering one tonight.</div>
+            <div class="post-tools"><span class="up">&#9650; 97</span><span>Reply</span></div>
+
+            <div class="post reply">
+                <div class="post-top">
+                    <div class="post-av" style="background:#5b2333;">DM</div>
+                    <div>
+                        <div class="post-name">Diane Marsh</div>
+                        <div class="post-when">1 week ago</div>
+                    </div>
+                </div>
+                <div class="post-text">Joanne &mdash; thank you for sharing. We&rsquo;re all in this together. Give your mom a hug from me.</div>
+                <div class="post-tools"><span class="up">&#9650; 48</span><span>Reply</span></div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer class="foot">
+    <div class="foot-legal">
+        <strong>DISCLAIMER:</strong> This article is an advertorial and is not independent journalism. The content is sponsored and reflects the opinions and experiences described within it. Individual results may vary. The product discussed is not intended to diagnose, treat, cure, or prevent any disease, and is not a replacement for professional medical care or emergency services. Consult your healthcare provider regarding any medical condition. The testimonials and experiences shared here represent individual cases and do not guarantee similar results for every user.
+    </div>
+    <div class="foot-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="term-of-use.html">Terms of Use</a>
+        <a href="disclaimer.html">Disclaimer</a>
+    </div>
+    <p>&copy; <span id="year"></span> Hearthside Review. All rights reserved.</p>
+</footer>
+
+<div class="dock" id="dock">
+    <a href="https://www.angelsense.com/gps-tracker-for-elderly/?utm_source=caregiver_journal&amp;utm_medium=native&amp;utm_campaign=presell_reloj&amp;ref=alejandrita3125" class="btn">Check AngelSense Availability</a>
+</div>
+
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    (function() {
+        var now = new Date();
+        var months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+        var shortMonths = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+        var fullDate = months[now.getMonth()] + ' ' + now.getDate() + ', ' + now.getFullYear();
+        var shortDate = shortMonths[now.getMonth()] + ' ' + now.getDate() + ', ' + now.getFullYear();
+
+        var hours = now.getHours();
+        var ampm = hours >= 12 ? 'PM' : 'AM';
+        hours = hours % 12;
+        hours = hours ? hours : 12;
+        var minutes = now.getMinutes();
+        minutes = minutes < 10 ? '0' + minutes : minutes;
+        var stamp = shortDate + ' — ' + hours + ':' + minutes + ' ' + ampm + ' CST';
+
+        var dtEl = document.querySelector('.js-datetime');
+        if (dtEl) dtEl.textContent = stamp;
+
+        document.querySelectorAll('.js-date-short').forEach(function(el) { el.textContent = shortDate; });
+        document.querySelectorAll('.js-date-full').forEach(function(el) { el.textContent = fullDate; });
+    })();
+
+    (function() {
+        var trigger = document.getElementById('offer-trigger');
+        var dock = document.getElementById('dock');
+        if (!trigger || !dock) return;
+        window.addEventListener('scroll', function() {
+            if (trigger.getBoundingClientRect().bottom < 0) {
+                dock.classList.add('show');
+            } else {
+                dock.classList.remove('show');
+            }
+        });
+    })();
+</script>
+
+</body>
+</html>
